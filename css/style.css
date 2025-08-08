@@ -1,0 +1,139 @@
+body {
+    background-color: #1a1d29;
+    place-content: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+}
+.divbox {
+background-color: #0f1419;
+opacity: 1;
+border-radius: 5px;
+align-content: center;
+width: 50%;
+border-radius: 10px;
+border-color: white;
+height: 50%;
+margin-left: 25%;
+margin-top: 10%;
+padding-bottom: 2%;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    padding: 10px;
+}
+::placeholder {
+  color: gray;
+  opacity: 1; 
+}
+.todoinput {
+    border-radius: 10px;
+    border-style:solid;
+    border-color: mediumslateblue;
+    margin-left: 40px;
+    height: 40px;
+    width: 40%;
+    color: gray;
+    background-color: #20232a;
+}
+
+.dateinput {
+    border-radius: 10px;
+    border-style:solid;
+    border-color: mediumslateblue;
+    margin-left: 10px;
+    height: 40px;
+    width: 40%;
+    color: gray;
+    background-color: #20232a;
+}
+
+.add {
+    border-radius: 10px;
+    border-style: hidden;
+    height: 40px;
+    width: 50px;
+    margin-left: 10px;
+    background-color:rgb(72, 23, 250);
+}
+
+.filter {
+    border-radius: 10px;
+    background-color: #1a1d29;
+    margin-left: 40px;
+    height: 40px;
+    width: 10%;
+    color:mediumslateblue;
+    border:none;
+    padding:3px;
+    font-weight: bolder;
+}
+.delete{
+    border-radius: 10px;
+    background-color: #1a1d29;
+    height: 40px;
+    width: 12%;
+    margin-left: 68%;
+    background-color:rgb(72, 23, 250);
+    border: none;
+    padding:3px
+}
+
+.add:hover{
+    border-radius: 10px;
+    border-style: hidden;
+    height: 40px;
+    width: 50px;
+    margin-left: 10px;
+    background-color:rgb(60, 39, 202);
+}
+.filter:hover{
+    border-radius: 10px;
+    background-color: #282d3f;
+    margin-left: 40px;
+    height: 40px;
+    width: 10%;
+    color:mediumslateblue;
+    border:none;
+    padding:3px
+}
+.delete:hover{
+    border-radius: 10px;
+    background-color: #1a1d29;
+    height: 40px;
+    width: 12%;
+    margin-left: 68%;
+    background-color:rgb(60, 39, 202);
+    border: none;
+    padding:3px
+}
+table{
+    background-color: #20232a;
+    color: mediumslateblue;
+    width: 90%;
+    margin: auto;
+    border-radius: 7px;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: separate;
+    border-spacing: 8px;
+}
+th{
+    font-size: smaller;
+    padding: 4px;
+}
+td{
+    text-align: center;
+    font-size: medium;
+    padding:4px
+}
+
+footer{
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

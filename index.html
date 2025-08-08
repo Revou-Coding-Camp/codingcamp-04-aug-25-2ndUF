@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frederic Julius Hartono Todo List</title>
+    <!--CSS External Link-->
+      <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="divbox">
+        <h1><b>Todo List Application</b></h1>
+        <!--Todo List Form-->
+        <form>
+        <input type="text" class="todoinput" placeholder="Add a todo..." id="todoInput"> 
+        <input type="date" class="dateinput" id="dateInput">
+        <button type="button" onclick="validateForm()" class="add">+</button>
+        </form>
+        <br>
+        <br>
+        <!--Filter Between Task, Date and Status-->
+    <button type="button" class="filter" onclick="filterTodos()"><b>FILTER</b></button>
+    <button type="button" onclick="clearTodos()" class="delete"><b>DELETE ALL</b></button>
+    <br> 
+    
+    <br>
+    <br>
+    <br>
+    <table>
+        <tr>
+        <th>TASK</th><th>DUE DATE</th><th>STATUS</th><th>ACTIONS</th>
+        </tr>
+        <tbody id="to_do_list_data">
+        <tr><td colspan="4">No Task Found</td></tr>
+    </tbody>
+        
+       
+       
+    </table>
+    
+    </div>
+    <footer>
+        <p>Copyright: Made by Frederic</p>
+    </footer>
+
+<!--Javascript External Link-->
+<script src="js/script.js"></script>
+</body>
+</html>
